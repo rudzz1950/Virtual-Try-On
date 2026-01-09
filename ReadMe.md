@@ -15,6 +15,7 @@ This project is a sophisticated Streamlit-based web application that leverages G
 ## 🧠 System Architecture Mind Map
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 mindmap
   root((Virtual Clothing App))
     UI_Layer
