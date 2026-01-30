@@ -570,6 +570,18 @@ def main():
                 current_person_img = person_file_input
                 generated_img = None
                 
+                # Get Original Dimensions
+                orig_w, orig_h = 2160, 3840 # Default fallback
+                try:
+                    if hasattr(person_file_input, 'seek'):
+                        person_file_input.seek(0)
+                    with Image.open(person_file_input) as p_preview:
+                        orig_w, orig_h = p_preview.size
+                    if hasattr(person_file_input, 'seek'):
+                        person_file_input.seek(0)
+                except Exception as e:
+                    st.warning(f"Could not read original dimensions, defaulting to 4K: {e}")
+
                 # --- Step 1: Apply Top (if present) ---
                 if top_input:
                     st.info("Step 1/2: Applying Top...")
@@ -598,9 +610,9 @@ def main():
                     # 1. Remove watermark
                     clean_img = remove_watermark(generated_img)
                     
-                    # 2. Force Upscale to 4K (User Requirement)
-                    # We match 4K vertical resolution (Standard phone/fashion shot aspect)
-                    final_img = upscale_image(clean_img, 2160, 3840)
+                    # 2. Resize to Original Dimensions
+                    # We match the original person's image dimensions exactly.
+                    final_img = upscale_image(clean_img, orig_w, orig_h)
                     
                     st.success("Generation Successful!")
                     st.session_state.img_data = final_img

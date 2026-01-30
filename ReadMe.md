@@ -99,12 +99,34 @@ mindmap
 3.  **Generate**: Click "✨ GENERATE VIDEO".
 4.  **Process**: The app extracts frames (1 FPS by default for demo purposes), applies the try-on to each frame, and reconstructs the video.
 
+### 4. CLI Usage (try_on.py)
+For programmatic or batch usage, use the command-line interface:
+```bash
+python try_on.py --gcs_bucket gs://your-bucket --person_image person.jpg --product_image garment.jpg
+```
+
+**Arguments:**
+| Argument | Required | Description |
+|----------|----------|-------------|
+| `--project_id` | No | GCP Project ID (auto-detected if using gcloud CLI) |
+| `--region` | No | GCP Region (default: `us-central1`) |
+| `--gcs_bucket` | Yes | GCS Bucket URI (e.g., `gs://my-bucket`) |
+| `--person_image` | Yes | Path to the person's image |
+| `--product_image` | Yes | Path to the garment image |
+
 ## 📂 File Structure
 
-*   `app.py`: Main application entry point containing UI and logic.
-*   `.token`: Caches the last used access token (auto-generated).
+*   `app.py`: Main Streamlit application with UI and core try-on logic.
+*   `try_on.py`: Command-line interface (CLI) script for programmatic API access.
+*   `run.bat`: Windows batch script to launch the Streamlit app easily.
 *   `requirements.txt`: Python dependencies.
-*   `Readme.md`: This documentation file.
+*   `.token`: Caches the last used access token (auto-generated).
+
+### 📚 Documentation
+*   `ReadMe.md`: This documentation file.
+*   `auth_guide.md`: Detailed Google Cloud authentication setup guide.
+*   `gcp_setup_guide.md`: Step-by-step GCP project configuration instructions.
+*   `n8n_guide.md`: Guide for integrating with n8n workflow automation.
 
 ## 🔧 Technical Details
 
