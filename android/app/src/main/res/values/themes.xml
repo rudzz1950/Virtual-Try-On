@@ -1,0 +1,8 @@
+<resources>
+    <!-- Compose draws the UI; this theme only sets the window before Compose starts. -->
+    <style name="Theme.Fitroom" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+</resources>

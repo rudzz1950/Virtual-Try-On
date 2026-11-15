@@ -1,0 +1,770 @@
+[
+ {
+  "id": "navy-tee",
+  "name": "Navy Tee",
+  "category": "TEE",
+  "file": "navy-tee.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "CASUAL",
+   "MINIMALIST"
+  ],
+  "formality": 1,
+  "fit": "REGULAR",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 96.0,
+    "y": 300.0
+   },
+   "cuffInL": {
+    "x": 170.0,
+    "y": 358.0
+   },
+   "cuffOutR": {
+    "x": 704.0,
+    "y": 300.0
+   },
+   "cuffInR": {
+    "x": 630.0,
+    "y": 358.0
+   }
+  }
+ },
+ {
+  "id": "breton-tee",
+  "name": "Breton Stripe Tee",
+  "category": "TEE",
+  "file": "breton-tee.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "PREPPY",
+   "CLASSIC"
+  ],
+  "formality": 2,
+  "fit": "REGULAR",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 96.0,
+    "y": 300.0
+   },
+   "cuffInL": {
+    "x": 170.0,
+    "y": 358.0
+   },
+   "cuffOutR": {
+    "x": 704.0,
+    "y": 300.0
+   },
+   "cuffInR": {
+    "x": 630.0,
+    "y": 358.0
+   }
+  }
+ },
+ {
+  "id": "summit-tee",
+  "name": "Summit Graphic Tee",
+  "category": "TEE",
+  "file": "summit-tee.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "STREETWEAR",
+   "CASUAL"
+  ],
+  "formality": 1,
+  "fit": "RELAXED",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 96.0,
+    "y": 300.0
+   },
+   "cuffInL": {
+    "x": 170.0,
+    "y": 358.0
+   },
+   "cuffOutR": {
+    "x": 704.0,
+    "y": 300.0
+   },
+   "cuffInR": {
+    "x": 630.0,
+    "y": 358.0
+   }
+  }
+ },
+ {
+  "id": "white-oxford",
+  "name": "White Oxford Shirt",
+  "category": "SHIRT",
+  "file": "white-oxford.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "CLASSIC",
+   "PREPPY",
+   "MINIMALIST"
+  ],
+  "formality": 3,
+  "fit": "SLIM",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 64.0,
+    "y": 612.0
+   },
+   "cuffInL": {
+    "x": 140.0,
+    "y": 634.0
+   },
+   "cuffOutR": {
+    "x": 736.0,
+    "y": 612.0
+   },
+   "cuffInR": {
+    "x": 660.0,
+    "y": 634.0
+   }
+  }
+ },
+ {
+  "id": "denim-shirt",
+  "name": "Denim Shirt",
+  "category": "SHIRT",
+  "file": "denim-shirt.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "CASUAL",
+   "BOHEMIAN"
+  ],
+  "formality": 2,
+  "fit": "REGULAR",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 64.0,
+    "y": 612.0
+   },
+   "cuffInL": {
+    "x": 140.0,
+    "y": 634.0
+   },
+   "cuffOutR": {
+    "x": 736.0,
+    "y": 612.0
+   },
+   "cuffInR": {
+    "x": 660.0,
+    "y": 634.0
+   }
+  }
+ },
+ {
+  "id": "crimson-ls",
+  "name": "Crimson Long Sleeve",
+  "category": "LONG_SLEEVE",
+  "file": "crimson-ls.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "CASUAL",
+   "GLAM"
+  ],
+  "formality": 2,
+  "fit": "REGULAR",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 64.0,
+    "y": 612.0
+   },
+   "cuffInL": {
+    "x": 140.0,
+    "y": 634.0
+   },
+   "cuffOutR": {
+    "x": 736.0,
+    "y": 612.0
+   },
+   "cuffInR": {
+    "x": 660.0,
+    "y": 634.0
+   }
+  }
+ },
+ {
+  "id": "black-knit",
+  "name": "Black Fine Knit",
+  "category": "KNIT",
+  "file": "black-knit.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "MINIMALIST",
+   "EDGY",
+   "CLASSIC"
+  ],
+  "formality": 3,
+  "fit": "SLIM",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 64.0,
+    "y": 612.0
+   },
+   "cuffInL": {
+    "x": 140.0,
+    "y": 634.0
+   },
+   "cuffOutR": {
+    "x": 736.0,
+    "y": 612.0
+   },
+   "cuffInR": {
+    "x": 660.0,
+    "y": 634.0
+   }
+  }
+ },
+ {
+  "id": "sage-ls",
+  "name": "Sage Long Sleeve",
+  "category": "LONG_SLEEVE",
+  "file": "sage-ls.png",
+  "width": 800,
+  "height": 760,
+  "aesthetics": [
+   "BOHEMIAN",
+   "CASUAL"
+  ],
+  "formality": 2,
+  "fit": "RELAXED",
+  "anchors": {
+   "neck": {
+    "x": 400.0,
+    "y": 64.0
+   },
+   "seamL": {
+    "x": 212.0,
+    "y": 108.0
+   },
+   "seamR": {
+    "x": 588.0,
+    "y": 108.0
+   },
+   "armpitL": {
+    "x": 240.0,
+    "y": 300.0
+   },
+   "armpitR": {
+    "x": 560.0,
+    "y": 300.0
+   },
+   "hemL": {
+    "x": 244.0,
+    "y": 708.0
+   },
+   "hemR": {
+    "x": 556.0,
+    "y": 708.0
+   },
+   "cuffOutL": {
+    "x": 64.0,
+    "y": 612.0
+   },
+   "cuffInL": {
+    "x": 140.0,
+    "y": 634.0
+   },
+   "cuffOutR": {
+    "x": 736.0,
+    "y": 612.0
+   },
+   "cuffInR": {
+    "x": 660.0,
+    "y": 634.0
+   }
+  }
+ },
+ {
+  "id": "indigo-jeans",
+  "name": "Indigo Jeans",
+  "category": "PANTS",
+  "file": "indigo-jeans.png",
+  "width": 600,
+  "height": 1040,
+  "aesthetics": [
+   "CASUAL",
+   "CLASSIC",
+   "STREETWEAR"
+  ],
+  "formality": 2,
+  "fit": "SLIM",
+  "anchors": {
+   "waistL": {
+    "x": 150.0,
+    "y": 24.0
+   },
+   "waistR": {
+    "x": 450.0,
+    "y": 24.0
+   },
+   "crotch": {
+    "x": 300.0,
+    "y": 300.0
+   },
+   "legOutL": {
+    "x": 142.0,
+    "y": 1016.0
+   },
+   "legInL": {
+    "x": 284.0,
+    "y": 1016.0
+   },
+   "legOutR": {
+    "x": 458.0,
+    "y": 1016.0
+   },
+   "legInR": {
+    "x": 316.0,
+    "y": 1016.0
+   }
+  }
+ },
+ {
+  "id": "charcoal-trousers",
+  "name": "Charcoal Trousers",
+  "category": "PANTS",
+  "file": "charcoal-trousers.png",
+  "width": 600,
+  "height": 1040,
+  "aesthetics": [
+   "CLASSIC",
+   "MINIMALIST"
+  ],
+  "formality": 4,
+  "fit": "SLIM",
+  "anchors": {
+   "waistL": {
+    "x": 150.0,
+    "y": 24.0
+   },
+   "waistR": {
+    "x": 450.0,
+    "y": 24.0
+   },
+   "crotch": {
+    "x": 300.0,
+    "y": 300.0
+   },
+   "legOutL": {
+    "x": 142.0,
+    "y": 1016.0
+   },
+   "legInL": {
+    "x": 284.0,
+    "y": 1016.0
+   },
+   "legOutR": {
+    "x": 458.0,
+    "y": 1016.0
+   },
+   "legInR": {
+    "x": 316.0,
+    "y": 1016.0
+   }
+  }
+ },
+ {
+  "id": "khaki-chinos",
+  "name": "Khaki Chinos",
+  "category": "PANTS",
+  "file": "khaki-chinos.png",
+  "width": 600,
+  "height": 1040,
+  "aesthetics": [
+   "PREPPY",
+   "CLASSIC"
+  ],
+  "formality": 3,
+  "fit": "REGULAR",
+  "anchors": {
+   "waistL": {
+    "x": 150.0,
+    "y": 24.0
+   },
+   "waistR": {
+    "x": 450.0,
+    "y": 24.0
+   },
+   "crotch": {
+    "x": 300.0,
+    "y": 300.0
+   },
+   "legOutL": {
+    "x": 142.0,
+    "y": 1016.0
+   },
+   "legInL": {
+    "x": 284.0,
+    "y": 1016.0
+   },
+   "legOutR": {
+    "x": 458.0,
+    "y": 1016.0
+   },
+   "legInR": {
+    "x": 316.0,
+    "y": 1016.0
+   }
+  }
+ },
+ {
+  "id": "grey-joggers",
+  "name": "Grey Joggers",
+  "category": "PANTS",
+  "file": "grey-joggers.png",
+  "width": 600,
+  "height": 1040,
+  "aesthetics": [
+   "SPORTY",
+   "STREETWEAR"
+  ],
+  "formality": 1,
+  "fit": "RELAXED",
+  "anchors": {
+   "waistL": {
+    "x": 150.0,
+    "y": 24.0
+   },
+   "waistR": {
+    "x": 450.0,
+    "y": 24.0
+   },
+   "crotch": {
+    "x": 300.0,
+    "y": 300.0
+   },
+   "legOutL": {
+    "x": 142.0,
+    "y": 1016.0
+   },
+   "legInL": {
+    "x": 284.0,
+    "y": 1016.0
+   },
+   "legOutR": {
+    "x": 458.0,
+    "y": 1016.0
+   },
+   "legInR": {
+    "x": 316.0,
+    "y": 1016.0
+   }
+  }
+ },
+ {
+  "id": "navy-shorts",
+  "name": "Navy Chino Shorts",
+  "category": "SHORTS",
+  "file": "navy-shorts.png",
+  "width": 600,
+  "height": 560,
+  "aesthetics": [
+   "CASUAL",
+   "PREPPY"
+  ],
+  "formality": 1,
+  "fit": "REGULAR",
+  "anchors": {
+   "waistL": {
+    "x": 150.0,
+    "y": 24.0
+   },
+   "waistR": {
+    "x": 450.0,
+    "y": 24.0
+   },
+   "crotch": {
+    "x": 300.0,
+    "y": 270.0
+   },
+   "legOutL": {
+    "x": 128.0,
+    "y": 536.0
+   },
+   "legInL": {
+    "x": 292.0,
+    "y": 536.0
+   },
+   "legOutR": {
+    "x": 472.0,
+    "y": 536.0
+   },
+   "legInR": {
+    "x": 308.0,
+    "y": 536.0
+   }
+  }
+ },
+ {
+  "id": "black-skirt",
+  "name": "Black Pleated Skirt",
+  "category": "SKIRT",
+  "file": "black-skirt.png",
+  "width": 600,
+  "height": 640,
+  "aesthetics": [
+   "MINIMALIST",
+   "CLASSIC",
+   "EDGY"
+  ],
+  "formality": 3,
+  "fit": "REGULAR",
+  "anchors": {
+   "waistL": {
+    "x": 196.0,
+    "y": 24.0
+   },
+   "waistR": {
+    "x": 404.0,
+    "y": 24.0
+   },
+   "hemL": {
+    "x": 96.0,
+    "y": 616.0
+   },
+   "hemR": {
+    "x": 504.0,
+    "y": 616.0
+   }
+  }
+ },
+ {
+  "id": "rust-skirt",
+  "name": "Rust Midi Skirt",
+  "category": "SKIRT",
+  "file": "rust-skirt.png",
+  "width": 600,
+  "height": 640,
+  "aesthetics": [
+   "BOHEMIAN",
+   "ROMANTIC"
+  ],
+  "formality": 2,
+  "fit": "RELAXED",
+  "anchors": {
+   "waistL": {
+    "x": 196.0,
+    "y": 24.0
+   },
+   "waistR": {
+    "x": 404.0,
+    "y": 24.0
+   },
+   "hemL": {
+    "x": 96.0,
+    "y": 616.0
+   },
+   "hemR": {
+    "x": 504.0,
+    "y": 616.0
+   }
+  }
+ }
+]

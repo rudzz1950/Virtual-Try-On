@@ -1,0 +1,16 @@
+# Credentials
+.token
+.env
+*service_account*.json
+*.keystore
+*.jks
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
