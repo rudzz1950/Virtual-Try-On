@@ -1,5 +1,0 @@
-google-auth
-requests
-Pillow
-streamlit
-opencv-python-headless
